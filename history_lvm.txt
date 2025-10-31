@@ -1,0 +1,108 @@
+    1  sudo fdisk -l
+    2  ls -l
+    3  cd carpeta_compartida 
+    4  ls -l
+    5  cd ..
+    6  sudo fdisk /dev/sdb
+    7  fdisk -l
+    8  sudo fdisk -l
+    9  [200~sudo fdisk /dev/sdb
+   10  sudo fdisk /dev/sdb
+   11  sudo lsblk
+   12  sudo fdisk /dev/sdd
+   13  sudo fdisk -l
+   14  sudo fdisk /dev/sdd
+   15  sudo fdisk -l
+   16  sudo fdisk /dev/sdd
+   17  sudo fdisk -l
+   18  free
+   19  free -h
+   20  sudo fdisk /dev/sdd1
+   21  sudo mkswap /dev/sdd1
+   22  sudo partprobe
+   23  sudo partx -a /dev/sdd
+   24  lsblk
+   25  sudo mkswap /dev/sdd1
+   26  sudo swapon /dev/sdd1
+   27  free -h
+   28  swapon -s
+   29  cat /proc/swaps
+   30  sudo fdisk /dev/sdc
+   31  sudo pvcreate /dev/sdd2/dev/sdd3/dev/sdd5/dev/sdd6/dev/sdc1/dev/sdc2
+   32  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/sdd5 /dev/sdd6 /dev/sdc1 /dev/sdc2
+   33  sudo pvs
+   34  sudo vgs
+   35  sudo pvs
+   36  sudo vgcreate vg_web /dev/sdc2
+   37  sudo pvs
+   38  sudo lvs
+   39  sudo pvs
+   40  sudo fdisk -l
+   41  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   42  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   43  sudo fdisk -l
+   44  echo "# TP2_Lucca_Franco" >> README.md
+   45  git init
+   46  git config --global init.defaultBranch <name>
+   47  ls -l
+   48  sudo fdisk -l
+   49  git init
+   50  git add README.md
+   51  git commit -m "TP2"
+   52  git config --global user.name "FranLucca"
+   53  git commit -m "TP2"
+   54  git branch -M main
+   55  git remote add origin git@github.com:FranLucca/TP2_Lucca_Franco.git
+   56  git push -u origin main
+   57  pwd
+   58  ls -l
+   59  ls ~/.ssh
+   60  ssh keygen -t ed25519 -C "franco.luccaok@gmail.com"
+   61  ssh-keygen -t ed25519 -C "franco.luccaok@gmail.com"
+   62  ssh-add ~/.ssh/id_ed25519
+   63  eval "$(ssh-agent -s)"
+   64  ssh-add ~/.ssh/id_ed25519
+   65  ssh-add -l
+   66  cat ~/.ssh/id_ed25519.pub
+   67  ssh -T git@github.com
+   68  git push -u origin main
+   69  git push -u origin master
+   70  git remote -v
+   71  git remote set-url origin git@github.com:FranLucca/TP2LuccaFranco.git
+   72  ssh -T git@github.com
+   73  git push -u origin main
+   74  ls -l
+   75  ls -la
+   76  mkdir -r .git
+   77  mkdir --help
+   78  rm -r .git
+   79  ls -la
+   80  cat .gitconfig
+   81  git init
+   82  git add.
+   83  git add .
+   84  git status
+   85  rm -r .git
+   86  git init
+   87  git remote add origin https://github.com/FranLucca/TP2_Lucca_Franco.git
+   88  git add .
+   89  git commit -m "tp2"
+   90  git push 
+   91  git push --set-upstream origin master
+   92  git branch -M main
+   93  git push -u origin main
+   94  vagrant halt
+   95  exit
+   96  ls -l
+   97  sudo fdisk -l
+   98  exit
+   99  ls -la
+  100  cd .ssh
+  101  ls -l
+  102  cat id_ed25519.pub
+  103  cd ..
+  104  git clone git@github.com:FranLucca/TP2_Lucca_Franco.git
+  105  sudo pvs > pvs.txt
+  106  sudo vgs > vgs.txt
+  107  sudo lvs > lvs.txt
+  108  history > history_lvm.txt
